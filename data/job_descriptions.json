@@ -1,0 +1,57 @@
+[
+  {
+    "job_id": "JD001",
+    "title": "Senior Data Scientist",
+    "company": "Redrob AI",
+    "location": "Bengaluru",
+    "experience_required": "4-7 years",
+    "description": "We are looking for a Senior Data Scientist to join Redrob AI's core intelligence team.\nYou will build ML models that power candidate-job matching at scale across 15M+ profiles.\n\nResponsibilities:\n- Design and deploy NLP models for semantic resume-JD matching\n- Build ranking and recommendation systems using embeddings and LLMs\n- Work with large-scale structured and unstructured hiring data\n- Collaborate with product and engineering to ship AI features\n\nRequirements:\n- Strong Python skills (pandas, scikit-learn, PyTorch or TensorFlow)\n- Experience with NLP, transformers, and embedding models\n- Hands-on with LLMs (OpenAI, Claude, or open-source)\n- Experience with SQL and working with large datasets\n- Prior experience in hiring tech, HR tech, or recommendation systems is a plus\n- Strong communication and ability to explain model decisions",
+    "skills_required": [
+      "Python",
+      "NLP",
+      "Machine Learning",
+      "LLMs",
+      "SQL",
+      "PyTorch",
+      "Recommendation Systems"
+    ],
+    "seniority": "Senior"
+  },
+  {
+    "job_id": "JD002",
+    "title": "Backend Engineer \u2014 Python",
+    "company": "Zepto",
+    "location": "Mumbai",
+    "experience_required": "2-5 years",
+    "description": "Zepto is hiring a Backend Engineer to scale our core commerce platform serving 10M+ daily users.\n\nResponsibilities:\n- Build and maintain high-performance REST APIs using FastAPI / Django\n- Design microservices architecture and distributed systems\n- Optimize database queries and caching layers (Redis, PostgreSQL)\n- Ensure 99.9% uptime via monitoring, alerting, and on-call\n\nRequirements:\n- Proficient in Python (FastAPI, Django, or Flask)\n- Experience with PostgreSQL, Redis, and message queues (Kafka or RabbitMQ)\n- Understanding of distributed systems and system design\n- Familiar with Docker, Kubernetes, and CI/CD pipelines\n- Experience scaling services to millions of users is a strong plus",
+    "skills_required": [
+      "Python",
+      "FastAPI",
+      "Django",
+      "PostgreSQL",
+      "Redis",
+      "Kafka",
+      "Docker",
+      "Kubernetes"
+    ],
+    "seniority": "Mid"
+  },
+  {
+    "job_id": "JD003",
+    "title": "ML Engineer \u2014 Search & Ranking",
+    "company": "Flipkart",
+    "location": "Bengaluru",
+    "experience_required": "3-6 years",
+    "description": "Flipkart's Search team is looking for an ML Engineer to improve product discovery for 400M users.\n\nResponsibilities:\n- Build and improve ranking models for search results\n- Design learning-to-rank (LTR) systems using XGBoost, LambdaMART\n- Work on query understanding, intent detection, and semantic search\n- A/B test ranking changes and measure impact on business metrics\n\nRequirements:\n- Strong ML fundamentals \u2014 ranking, classification, regression\n- Experience with LTR frameworks (XGBoost, LightGBM)\n- Familiarity with vector search (FAISS, Elasticsearch)\n- Python proficiency and experience with large-scale data pipelines\n- Bonus: knowledge of transformer-based retrieval (DPR, ColBERT)",
+    "skills_required": [
+      "Machine Learning",
+      "Ranking",
+      "XGBoost",
+      "Python",
+      "FAISS",
+      "Elasticsearch",
+      "NLP"
+    ],
+    "seniority": "Mid-Senior"
+  }
+]
